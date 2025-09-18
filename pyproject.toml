@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "PlainTeX"
+version = "0.5.1"
+description = "LaTeX cleaner with captions, glossary spacing, smart footnotes, and global citations."
+readme = "README.md"
+authors = [{ name = "Christian Fruhwirth-Reisinger" }]
+requires-python = ">=3.9"
+dependencies = ["hydra-core>=1.3", "pydantic>=2.7"]
+
+[tool.setuptools.package-data]
+"latex_cleaner" = ["../../conf/config.yaml"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[project.scripts]
+latex-cleaner = "plaintex.cli:main"

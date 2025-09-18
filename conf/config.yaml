@@ -1,0 +1,6 @@
+root_dir: .
+folders: ["."]
+include_glob: ["**/*.tex"]
+extra_extensions: [".tex"]
+output_json: ""
+normalize_whitespace: true
